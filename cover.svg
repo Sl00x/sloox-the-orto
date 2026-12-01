@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" width="640" height="520">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a1f4a"/>
+      <stop offset="1" stop-color="#0d0e12"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="520" fill="url(#g)"/>
+  <circle cx="500" cy="110" r="46" fill="#ff5fa2" opacity=".85"/>
+  <path d="M0 400 L140 300 L260 370 L380 260 L520 350 L640 290 L640 520 L0 520 Z" fill="#15131f"/>
+  <text x="40" y="470" fill="#f3f4f6" font-family="sans-serif" font-size="44" font-weight="700">the orto</text>
+</svg>

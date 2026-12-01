@@ -1,0 +1,29 @@
+{
+  "slug": "the-orto",
+  "title": "the orto",
+  "tagline": "Une accroche courte.",
+  "description": "Deux phrases pour donner envie : ce qu'on fait, avec qui.",
+  "genres": [
+    "Action"
+  ],
+  "mode": "multi",
+  "players": {
+    "min": 1,
+    "max": 8
+  },
+  "view": "orthographic-3d",
+  "renderer": "3d",
+  "cover": "cover.svg",
+  "releasedAt": "2026-12-01",
+  "draft": false,
+  "controls": [
+    {
+      "keys": "ZQSD / WASD / flèches",
+      "action": "Se déplacer"
+    },
+    {
+      "keys": "Entrée",
+      "action": "Discuter"
+    }
+  ]
+}
